@@ -4,14 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e53976f9-7cea-48b8-ba39-6cb97f6e498f" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/pycharm tutedude asssignments.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-    </list>
+    <list default="true" id="e53976f9-7cea-48b8-ba39-6cb97f6e498f" name="Changes" comment="Assig_1" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -68,7 +61,7 @@
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable",
     "vue.rearranger.settings.migration": "true"
   },
   "keyToStringList": {
@@ -92,8 +85,41 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1759664619923</updated>
-      <workItem from="1759664621393" duration="5568000" />
+      <workItem from="1759664621393" duration="7887000" />
     </task>
+    <task id="LOCAL-00001" summary="Assig_1">
+      <option name="closed" value="true" />
+      <created>1759672418810</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1759672418810</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Assig_1">
+      <option name="closed" value="true" />
+      <created>1759673321354</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1759673321354</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Assig_1">
+      <option name="closed" value="true" />
+      <created>1759673337545</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1759673337545</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Assig_1">
+      <option name="closed" value="true" />
+      <created>1759674039823</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1759674039823</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -119,6 +145,10 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Assig_1" />
+    <option name="LAST_COMMIT_MESSAGE" value="Assig_1" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
